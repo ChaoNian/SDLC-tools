@@ -20,3 +20,7 @@
 | 原型验证 | 低保真原型走查交互路径 |
 
 > 免注册可查看，编辑与导出需登录账号。
+
+诺达画板 (Noda) — 纯 Swift 原生 macOS 无限白板与架构画图工具，手绘/架构双风格、思维导图、表格与 AI
+https://github.com/woodti/noda
+https://woodui.com/noda/
